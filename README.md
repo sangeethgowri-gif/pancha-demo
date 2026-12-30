@@ -1,14 +1,16 @@
 # Pancha - Finding My Way to Mama
-A free 3D adventure for Windows PC by Frostglizzy Games, Sri Lanka. Version 1.0.
+A free 3D adventure for Windows PC by Frostglizzy Games, Sri Lanka. Version 1.1.
 
 A small panda looks for mama through green hill country. Six missions and the ending: the jungle, the village, the Nine Arch Bridge, Monkey Grove, the waterfall and old temple, and the zoo at night.
 
-![Pancha version 1.0](pancha_v1.0.jpg)
+![Pancha](pancha_v1.0.jpg)
 
-**Tested by an automatic player only.** On a fresh unzipped copy it played the whole story in one run to "The End", through every change of mission, with no crash. In an earlier run of the same copy it stopped moving in the village and did not finish (no crash). No person has played missions 4 to 6. Golden leaves were not all collected, and a controller and the graphics levels were not tested. Please expect mistakes.
+**New since 1.0:** soft lights show the way (T shows them again), an arrow at the screen edge, the next mission starts by itself after 10 seconds or with Enter, falling into water or a hole costs a heart, and a new player guide.
+
+**Tested by an automatic player only.** On a fresh unzipped copy of 1.1 it played the whole story once, drawn off screen, and reached "The End" through all six missions with no crash. No person has reported playing 1.1. A controller, the graphics levels and the T key were not tested. Please expect mistakes.
 
 ## Download and play
-1. Open **Releases** on this page and download `Pancha_Demo_v1.0.zip` (about 490 MB).
+1. Open **Releases** on this page and download `Pancha_Demo_v1.1.zip` (about 490 MB).
 2. Unzip the whole folder first.
 3. Double-click `PandaGame.exe`, then press Enter.
 
@@ -25,6 +27,7 @@ Windows may warn that the maker is unknown, because the game is new and not code
 | Graphics Low to Ultra | G | Back / View |
 | Ring the bell (Mission 6) | Q or right click | Right shoulder |
 | Continue last mission (title screen) | C | Y |
+| Show the way | T | D-pad up |
 | Close | Esc | |
 
 On the railway bridge, when the horn sounds, stand in a stone bay at the side until the train has passed. After each mission press Enter for the next one.
