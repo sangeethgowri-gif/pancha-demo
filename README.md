@@ -1,12 +1,12 @@
 # Pancha - Finding My Way to Mama
 **Early demo** by Frostglizzy Games, Sri Lanka. Free 3D adventure for Windows PC.
 
-A small panda looks for mama through green hill country. The demo holds Mission 1 (the jungle) and Mission 2 (the village).
+A small panda looks for mama through green hill country. The demo holds Mission 1 (the jungle), Mission 2 (the village) and Mission 3 (the Nine Arch Bridge).
 
-**Early demo:** so far it has been played only by an automatic test player, not by a person. Please expect mistakes.
+**Early demo:** version 0.4 has been played only by an automatic test player, not by a person. The player finished each of the three missions, each started on its own, in the released copy; golden leaves were not collected, and graphics levels and a controller were not tested. Please expect mistakes.
 
 ## Download and play
-1. Open **Releases** on this page and download `Pancha_Demo_v0.3.zip` (about 460 MB).
+1. Open **Releases** on this page and download `Pancha_Demo_v0.4.zip` (about 460 MB).
 2. Unzip the whole folder first.
 3. Double-click `PandaGame.exe`, then press Enter.
 
@@ -22,6 +22,8 @@ Windows may warn that the maker is unknown, because the game is new and not code
 | Skip talking | E | Y |
 | Graphics Low to Ultra | G | Back / View |
 | Close | Esc | |
+
+On the railway bridge, when the horn sounds, stand in a stone bay at the side until the train has passed. After each mission press Enter for the next one.
 
 ## Your PC
 Windows 10 or 11 (64-bit), a graphics chip with DirectX 12, 8 GB memory or more. Made and tested on a Ryzen 5 5600GT without a separate graphics card. Other PCs are not tested. If it is slow, press G.
